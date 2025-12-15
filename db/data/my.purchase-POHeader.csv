@@ -1,0 +1,4 @@
+ID,poNumber,supplier,status,createdAt
+101,PO-10001,ABC Supplier,Created,2024-01-15T10:00:00
+102,PO-10002,XYZ Industries,Approved,2024-02-01T15:30:00
+103,O-10003,Global Traders,Delivered,2024-02-20T09:20:00
